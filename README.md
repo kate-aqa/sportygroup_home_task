@@ -178,8 +178,7 @@ sportygroup_home_task/
 │       └── value_parsers.py
 ├── .env.example
 ├── pytest.ini
-├── requirements.txt
-└── Feature_Specification.pdf
+└── requirements.txt
 ```
 
 ## Architecture
